@@ -1,0 +1,851 @@
+/* =========================================
+   OPEN SHELF - COMPLETE WEBSITE STYLESHEET
+========================================= */
+
+
+/* 1. GENERAL STYLES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --ForestGreen: #425A45;
+    --OliveGreen: #616F0F;
+    --Goldenrod: #F0D77A;
+    --Cream: #F8F6EF;
+    --White: #FFFFFF;
+    --DarkText: #252A25;
+    --GreyText: #737873;
+    --LightGreen: #E9EEE7;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--Cream);
+    color: var(--DarkText);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* 2. HEADER AND NAVIGATION */
+
+.Header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 7%;
+    background-color: var(--White);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    position: relative;
+    z-index: 10;
+}
+
+.Logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: var(--ForestGreen);
+}
+
+.Logo span,
+.FooterLogo span {
+    color: var(--OliveGreen);
+}
+
+.Navigation {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.Navigation a {
+    color: var(--DarkText);
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.Navigation a:hover,
+.Navigation a.Active {
+    color: var(--OliveGreen);
+}
+
+.HeaderButtons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.LoginButton,
+.JoinButton {
+    display: inline-block;
+    padding: 11px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.LoginButton {
+    color: var(--ForestGreen);
+    border: 1px solid var(--ForestGreen);
+    background-color: transparent;
+}
+
+.LoginButton:hover {
+    background-color: var(--LightGreen);
+}
+
+.JoinButton {
+    color: var(--White);
+    background-color: var(--ForestGreen);
+    border: 1px solid var(--ForestGreen);
+}
+
+.JoinButton:hover {
+    background-color: var(--OliveGreen);
+}
+
+
+/* 3. HERO SECTIONS */
+
+.Hero,
+.ExploreHero,
+.CategoriesHero,
+.MyBooksHero,
+.DashboardWelcome {
+    padding: 85px 7%;
+    text-align: center;
+    background-color: var(--LightGreen);
+}
+
+.Hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    text-align: left;
+    min-height: 470px;
+}
+
+.HeroContent {
+    flex: 1;
+}
+
+.HeroContent h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: var(--ForestGreen);
+    margin: 18px 0;
+}
+
+.HeroContent p {
+    color: var(--GreyText);
+    max-width: 520px;
+    margin-bottom: 25px;
+}
+
+.HeroTag {
+    color: var(--OliveGreen);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.HeroImage {
+    flex: 1;
+    max-width: 480px;
+}
+
+.HeroImage img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.ExploreHero h1,
+.CategoriesHero h1,
+.MyBooksHero h1,
+.DashboardWelcome h1 {
+    color: var(--ForestGreen);
+    font-size: 42px;
+    margin: 12px 0;
+}
+
+.ExploreHero p,
+.CategoriesHero p,
+.MyBooksHero p,
+.DashboardWelcome p {
+    color: var(--GreyText);
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.DashboardWelcome .JoinButton {
+    margin-top: 25px;
+}
+
+
+/* 4. SECTION HEADINGS */
+
+.SectionHeading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.SectionHeading h2 {
+    color: var(--ForestGreen);
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.SectionHeading p {
+    color: var(--GreyText);
+}
+
+
+/* 5. FEATURED BOOKS AND BOOK CARDS */
+
+.FeaturedSection,
+.SearchSection,
+.ExploreBooks,
+.AllCategories,
+.MyBooksSection,
+.DashboardLinks {
+    padding: 65px 7%;
+}
+
+.BookContainer {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.BookCard {
+    background-color: var(--White);
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.BookCard:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+}
+
+.BookCard img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 7px;
+    margin-bottom: 15px;
+}
+
+.BookCard h3 {
+    color: var(--ForestGreen);
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.BookCard p {
+    color: var(--GreyText);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.BookCard .JoinButton,
+.BookCard .LoginButton {
+    margin-top: 5px;
+}
+
+
+/* 6. SEARCH SECTION */
+
+.SearchSection {
+    padding-top: 25px;
+    padding-bottom: 25px;
+    text-align: center;
+}
+
+.SearchInput {
+    width: 100%;
+    max-width: 600px;
+    padding: 15px 20px;
+    border: 1px solid #D7DED5;
+    border-radius: 30px;
+    outline: none;
+    background-color: var(--White);
+}
+
+.SearchInput:focus {
+    border-color: var(--OliveGreen);
+}
+
+
+/* 7. CATEGORIES */
+
+.CategoriesSection {
+    padding: 65px 7%;
+}
+
+.CategoryContainer {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.CategoryCard {
+    display: block;
+    padding: 28px 20px;
+    background-color: var(--White);
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.CategoryCard:hover {
+    transform: translateY(-5px);
+    background-color: var(--LightGreen);
+}
+
+.CategoryIcon {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.CategoryCard h3 {
+    color: var(--ForestGreen);
+    margin-bottom: 8px;
+}
+
+.CategoryCard p {
+    color: var(--GreyText);
+    font-size: 14px;
+}
+
+
+/* 8. MY BOOKS PAGE */
+
+.MyBooksSection {
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+.MyBooksSection + .MyBooksSection {
+    padding-top: 10px;
+}
+
+
+/* 9. BOOK DETAILS PAGE */
+
+.BookDetailsSection {
+    padding: 80px 7%;
+}
+
+.BookDetailsContainer {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    max-width: 1050px;
+    margin: auto;
+    background-color: var(--White);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.BookDetailsImage {
+    flex: 0 0 35%;
+}
+
+.BookDetailsImage img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.BookDetailsContent {
+    flex: 1;
+}
+
+.BookDetailsContent h1 {
+    color: var(--ForestGreen);
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.BookDetailsContent h3 {
+    color: var(--GreyText);
+    margin-bottom: 15px;
+}
+
+.BookDetailsContent h2 {
+    color: var(--ForestGreen);
+    font-size: 21px;
+    margin: 25px 0 10px;
+}
+
+.BookDetailsContent p {
+    margin-bottom: 14px;
+}
+
+.BookCategory {
+    color: var(--OliveGreen);
+    font-weight: bold;
+}
+
+.BookRating {
+    color: #C49A27;
+    margin: 15px 0;
+}
+
+.BookRating span {
+    color: var(--GreyText);
+    font-size: 13px;
+}
+
+.BookActions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+
+/* 10. READER PAGE */
+
+.ReaderSection {
+    padding: 55px 7%;
+    min-height: 70vh;
+}
+
+.ReaderHeader {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.BackLink {
+    display: inline-block;
+    color: var(--OliveGreen);
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.ReaderHeader h1 {
+    color: var(--ForestGreen);
+    font-size: 34px;
+}
+
+.ReaderHeader p {
+    color: var(--GreyText);
+}
+
+.ReadingContainer {
+    max-width: 850px;
+    margin: auto;
+    padding: 25px;
+    background-color: var(--White);
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.ReadingToolbar,
+.ReaderNavigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    border-bottom: 1px solid #E5E8E3;
+}
+
+.ReaderNavigation {
+    border-bottom: none;
+    border-top: 1px solid #E5E8E3;
+    margin-top: 25px;
+}
+
+.ReaderButton,
+.ReaderNavigation button {
+    padding: 9px 18px;
+    background-color: var(--LightGreen);
+    color: var(--ForestGreen);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.BookText {
+    padding: 35px 25px;
+    font-size: 18px;
+    line-height: 2;
+}
+
+.BookText h2,
+.BookText h3 {
+    color: var(--ForestGreen);
+    margin-bottom: 20px;
+}
+
+.BookText p {
+    margin-bottom: 20px;
+}
+
+
+/* 11. LOGIN PAGE */
+
+.LoginSection {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    background-color: var(--LightGreen);
+}
+
+.LoginContainer {
+    width: 100%;
+    max-width: 450px;
+    background-color: var(--White);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.LoginContainer h1 {
+    color: var(--ForestGreen);
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.LoginContainer > p {
+    color: var(--GreyText);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.FormGroup {
+    margin-bottom: 20px;
+}
+
+.FormGroup label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.FormGroup input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #D7DED5;
+    border-radius: 6px;
+    outline: none;
+}
+
+.FormGroup input:focus {
+    border-color: var(--OliveGreen);
+}
+
+.FormOptions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.FormOptions a,
+.AccountText a {
+    color: var(--OliveGreen);
+    font-weight: bold;
+}
+
+.LoginContainer form > .JoinButton {
+    width: 100%;
+}
+
+.AccountText {
+    margin-top: 22px;
+    font-size: 14px;
+}
+
+
+/* 12. DASHBOARD PAGE */
+
+.DashboardContainer {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.DashboardCard {
+    background-color: var(--White);
+    padding: 28px 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.DashboardCard:hover {
+    transform: translateY(-5px);
+}
+
+.DashboardIcon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.DashboardCard h3 {
+    color: var(--ForestGreen);
+    margin-bottom: 10px;
+}
+
+.DashboardCard p {
+    color: var(--GreyText);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.DashboardCard a {
+    color: var(--OliveGreen);
+    font-weight: bold;
+}
+
+
+/* 13. FOOTER */
+
+.Footer {
+    background-color: var(--ForestGreen);
+    color: var(--White);
+    padding: 45px 7% 20px;
+    text-align: center;
+}
+
+.FooterLogo {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.FooterLogo span {
+    color: var(--Goldenrod);
+}
+
+.FooterContent p {
+    color: #E4E9E3;
+    margin-bottom: 20px;
+}
+
+.FooterLinks {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.FooterLinks a {
+    color: var(--White);
+    font-size: 14px;
+}
+
+.FooterLinks a:hover {
+    color: var(--Goldenrod);
+}
+
+.Copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 18px;
+    font-size: 13px;
+    color: #DDE4DD;
+}
+
+
+/* 14. TABLET RESPONSIVENESS */
+
+@media (max-width: 1000px) {
+
+    .Header {
+        padding: 18px 4%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .Navigation {
+        gap: 15px;
+    }
+
+    .BookContainer,
+    .DashboardContainer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .HeroContent h1 {
+        font-size: 38px;
+    }
+
+}
+
+
+/* 15. MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+
+    .Header {
+        flex-direction: column;
+        padding: 18px 5%;
+    }
+
+    .Navigation {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .Navigation a {
+        font-size: 13px;
+    }
+
+    .Hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 6%;
+    }
+
+    .HeroContent h1 {
+        font-size: 34px;
+    }
+
+    .HeroImage {
+        width: 100%;
+    }
+
+    .ExploreHero,
+    .CategoriesHero,
+    .MyBooksHero,
+    .DashboardWelcome {
+        padding: 55px 6%;
+    }
+
+    .ExploreHero h1,
+    .CategoriesHero h1,
+    .MyBooksHero h1,
+    .DashboardWelcome h1 {
+        font-size: 32px;
+    }
+
+    .BookContainer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .BookCard {
+        padding: 10px;
+    }
+
+    .BookCard img {
+        height: 175px;
+    }
+
+    .BookCard h3 {
+        font-size: 14px;
+    }
+
+    .CategoryContainer,
+    .DashboardContainer {
+        grid-template-columns: 1fr;
+    }
+
+    .BookDetailsContainer {
+        flex-direction: column;
+        padding: 22px;
+        gap: 25px;
+    }
+
+    .BookDetailsImage {
+        width: 100%;
+    }
+
+    .BookDetailsImage img {
+        max-height: 350px;
+    }
+
+    .BookDetailsContent h1 {
+        font-size: 28px;
+    }
+
+    .BookActions {
+        flex-direction: column;
+    }
+
+    .BookActions a {
+        width: 100%;
+    }
+
+    .LoginContainer {
+        padding: 28px 22px;
+    }
+
+    .ReaderSection {
+        padding: 35px 5%;
+    }
+
+    .ReadingContainer {
+        padding: 12px;
+    }
+
+    .BookText {
+        padding: 25px 12px;
+        font-size: 16px;
+    }
+
+    .ReadingToolbar,
+    .ReaderNavigation {
+        gap: 12px;
+    }
+
+    .FeaturedSection,
+    .SearchSection,
+    .ExploreBooks,
+    .AllCategories,
+    .MyBooksSection,
+    .DashboardLinks {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .FooterLinks {
+        gap: 15px;
+    }
+
+}
+
+
+/* END OF OPEN SHELF STYLESHEET */
